@@ -1,2 +1,1 @@
-# mano-jaan-
- for sweet wifeyyyyy 
+.........still updating 
